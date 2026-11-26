@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Vellune</string>
+    <string name="default_home_url">https://vellune7.ai.studio/</string>
+    <string name="nav_app">Vellune App</string>
+    <string name="nav_bookmarks">Quick Links</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_settings">App Shell</string>
+    <string name="action_reload">Reload Page</string>
+    <string name="action_back">Navigate Back</string>
+    <string name="action_forward">Navigate Forward</string>
+    <string name="action_home">Go to Vellune Home</string>
+    <string name="action_fullscreen">Toggle Immersive Fullscreen</string>
+    <string name="action_share">Share Link</string>
+    <string name="action_open_browser">Open in External Browser</string>
+    <string name="action_bookmark_current">Bookmark Current Page</string>
+    <string name="offline_title">Unable to Reach Vellune</string>
+    <string name="offline_subtitle">Check your internet connection or verify that vellune7.ai.studio is online.</string>
+    <string name="action_retry">Retry Connection</string>
+    <string name="loading_vellune">Connecting to Vellune…</string>
+    <string name="bookmarks_empty_title">No Saved Routes Yet</string>
+    <string name="bookmarks_empty_subtitle">Pin your favorite pages or sub-routes inside Vellune for instant one-tap launch.</string>
+    <string name="notes_empty_title">No Session Notes Yet</string>
+    <string name="notes_empty_subtitle">Capture quick thoughts, prompts, or snippets while using Vellune.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Vellune",
+  "description": "Native Android app for Vellune (vellune7.ai.studio) with full-screen immersive WebView, quick bookmarks, snapshots, and offline-ready controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
